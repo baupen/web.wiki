@@ -14,3 +14,7 @@ To share the issues in a safe way with external personnel, a link or a pdf repor
 ## Vision
 What we want to archive
 - dynamic overview: To adapt to different workflows of managers, the single view allows to filer & export in various different ways
+
+## Reach out
+What we wish to archive in the future
+- context information: Connect issues together with other relevant information
