@@ -19,4 +19,4 @@ What we want to archive with the dashboard
 ## Reach out
 What we wish to archive in the future
 - history: show if things get better or get worse 
-- predict likely events: warn the construction manager if something should be done before its too late
+- be a utility: warn the construction manager if something should be done before its too late
