@@ -2,13 +2,13 @@ Optimized for printing, this pdf can be generated over any selection of issues.
 
 # Components
 ## general infos
-Image & general information about the construction site, applied filters to the issues & a list of selected components of the report. The pages also contains information about who has generated the report when and how many pages it consists of.
+To get an overview of the generated report, it starts with general information about the construction site, the applied filters to the issues & a list of selected components of the report. Each page also contains information when and who has generated the report and how many pages it consists of.
 
 ## summary tables
-Tables summarizing how many issues of a certain status exist. Summaries are possible by map, craft or craftsmen.
+To get an overview of the contained issues, it is possible to include summary tables which show how many issues of a certain status exist. These aggregations can be performed by map, craft or craftsmen.
 
 ## issues
-Issues are rendered inside its containing maps (if they are positioned), and listed in a table, with description and when which status was set by whom. The images of the issues (if any) are rendered as a grid.
+To be able to fix or document issues, they are described in detail in a table, with description and when which status was set by whom. If they were positioned on a map, the number of the respective issue is rendered at the correct position inside an image of the map. If an image was attached to the issue, the image is also contained inside the report.
 
 # Meta
 ## Vision
